@@ -11,16 +11,8 @@
       "resource_key": "assets/branding/workspace-banner",
       "created_by": "Dot#2",
       "created_at": "2026-12-03T06:07:14.899Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue1-banner-20261203",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-03T06:23:29.631Z",
-        "expires_at": "2026-12-03T07:23:29.631Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-1/dot3-issue1-banner-20261203"
-      },
       "original_claim": {
         "claim_id": "dot3-issue1-banner-20261203",
         "member": "Dot#3",
@@ -28,6 +20,38 @@
         "expires_at": "2026-12-03T07:23:29.631Z",
         "mode": "exclusive",
         "work_branch": "work/issue-1/dot3-issue1-banner-20261203"
+      },
+      "deliveries": [
+        {
+          "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
+          "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png",
+          "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue1-banner-20261203",
+          "at": "2026-12-03T06:26:58.679Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-1/v001__Dot-3__20261203T062658Z"
+        }
+      ],
+      "claim_history": {
+        "dot3-issue1-banner-20261203": {
+          "claim_id": "dot3-issue1-banner-20261203",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-03T06:23:29.631Z",
+          "expires_at": "2026-12-03T07:23:29.631Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-1/dot3-issue1-banner-20261203"
+        }
+      },
+      "completion": {
+        "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
+        "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png",
+        "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue1-banner-20261203",
+        "at": "2026-12-03T06:26:58.679Z"
       }
     }
   },
@@ -55,6 +79,34 @@
         "expires_at": "2026-12-03T07:23:29.631Z",
         "mode": "exclusive",
         "work_branch": "work/issue-1/dot3-issue1-banner-20261203"
+      }
+    },
+    "dot3-issue1-banner-20261203-complete": {
+      "digest": "b1e44b4744574234128030515c496a18bc3aa763e8e8a26efae0f58236f485e6",
+      "result": {
+        "task_id": "issue-1",
+        "claim_id": "dot3-issue1-banner-20261203",
+        "artifact": {
+          "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
+          "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png",
+          "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue1-banner-20261203",
+          "at": "2026-12-03T06:26:58.679Z"
+        },
+        "delivery": {
+          "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
+          "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png",
+          "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue1-banner-20261203",
+          "at": "2026-12-03T06:26:58.679Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-1/v001__Dot-3__20261203T062658Z"
+        },
+        "status": "complete"
       }
     }
   },
