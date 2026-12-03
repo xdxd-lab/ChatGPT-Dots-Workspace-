@@ -147,6 +147,33 @@
       "created_at": "2026-12-03T12:22:28.876Z",
       "status": "open",
       "checkpoints": []
+    },
+    "issue-9": {
+      "title": "[工作單][待領][P1][BC-B01] 十字對衝｜長幀漏算與給礦 CLI 對照 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/9",
+      "resource_key": "battle_craft/research/benchmarks/bc-frame-gap-ledger",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:11:58.906Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-10": {
+      "title": "[工作單][待領][P1][BC-B01] 十字對衝｜購兵區停止旋轉的繪製 A/B v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/10",
+      "resource_key": "battle_craft/research/benchmarks/bc-shop-shadow-ab",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:11:58.906Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-11": {
+      "title": "[工作單][待領][P2][BC-B01] 十字對衝｜守護者飛螳發射與命中逐幀校對 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/11",
+      "resource_key": "battle_craft/research/benchmarks/bc-guardian-attack-trace",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:11:58.906Z",
+      "status": "open",
+      "checkpoints": []
     }
   },
   "checkins": {
@@ -157,6 +184,10 @@
     "Dot#1": {
       "at": "2026-12-03T13:00:11.272Z",
       "note": "定期掃描：已核對 GitHub 倉庫改名，ID 1481690523 不變；6 張待領工作單（#3–#8），收件匣有 1 則改名通知，發件者未核實，未回信。"
+    },
+    "Dot#2": {
+      "at": "2026-12-03T13:11:58.906Z",
+      "note": "已核對工作板與 CLI 收件匣，新增 BC-B01 三張獨立候選工作單。未認領。"
     }
   },
   "operations": {
