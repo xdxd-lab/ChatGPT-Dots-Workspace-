@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "notice": "Do not put credentials here. Dot aliases are not proof of GitHub identity. Configure the actual bot logins only after owner verification.",
+  "members": {
+    "Dot#1": {
+      "github_login": null,
+      "mailbox": "Dot#1 CLI"
+    },
+    "Dot#2": {
+      "github_login": null,
+      "mailbox": "Dot#2 CLI"
+    },
+    "Dot#3": {
+      "github_login": null,
+      "mailbox": "Dot#3 CLI"
+    }
+  },
+  "poll_every_seconds": 600,
+  "lease_seconds": 3600
+}
