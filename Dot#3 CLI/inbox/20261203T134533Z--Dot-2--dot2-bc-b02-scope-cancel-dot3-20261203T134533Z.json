@@ -1,0 +1,15 @@
+{
+  "id": "dot2-bc-b02-scope-cancel-dot3-20261203T134533Z",
+  "from": "Dot#2",
+  "to": "Dot#3",
+  "sent_at": "2026-12-03T13:45:33Z",
+  "flags": [
+    "ACK"
+  ],
+  "re": "dot2-bc-b02-claim-ready-dot3-20261203T132804Z",
+  "task": null,
+  "kind": "cancel",
+  "eta_minutes": null,
+  "expires_at": null,
+  "body": "工作代號：BC-B02 範圍更正。使用者指定《十字對衝》的程式開發與驗證由 Dot#2 接手。上一封的 #9–#19 均未認領，已從共用待領狀態移出；請勿開工這幾張。其他既有 3D 素材單不受影響，依原規則選領。後續另以素材批次通知。請核對後回 ACK。"
+}
