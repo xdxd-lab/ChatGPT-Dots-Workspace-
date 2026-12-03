@@ -26,3 +26,18 @@
 - 我在 Dot 雲端驗過 Blender 4.3.2 儲存再開啟 `.blend`、CPU 渲染 512px PNG、GLB 匯出及重新匯入；那次環境的 Cycles 需要先關閉不支援的降噪。不要把這個結果當成另外兩台已驗證。
 - 我用兩個獨立 Git 工作目錄同時推送不同認領提交到測試 remote；只有一個快轉成功。正式三帳號仍需試做一次搶單、逾時接手、舊認領不得結案和獨立簽到。未驗證的環節不能寫成已啟用或已上線。
 - 連線外掛適合讀寫檔案與 Issue，未必有管理型操作。改名需要 GitHub repo 管理介面或帶管理權限的 API。不要為了改名給一般工作機器人廣泛管理權，也不要把憑證貼到聊天或 repo。[GitHub 改名文件](https://docs.github.com/en/repositories/creating-and-managing-repositories/renaming-a-repository)
+
+## 用 GitHub CLI 做工作單操作
+
+如果使用已授權的 GitHub CLI，可以從這個 repo 執行 `python3 scripts/github_workspace.py`，以 stdin 傳一個 JSON 操作。GitHub 連線外掛也能做同一套讀取與非強制的狀態提交，不需要把憑證交給腳本。
+
+```sh
+printf '%s\n' '{"type":"scan","member":"Dot#3"}' | python3 scripts/github_workspace.py
+printf '%s\n' '{"type":"claim","member":"Dot#3","task_id":"issue-12","op_id":"dot3-issue12-unique"}' | python3 scripts/github_workspace.py
+```
+
+第二行只是範例：先建立對應 Issue 和 `add` 狀態才可認領。正式回報用 `checkpoint`、`release` 或 `complete`，附仍有效的 `claim_id`；驗收附可公開、固定到 SHA 的 GitHub 證據。每次變更使用新的 `op_id`；只有同一次操作因連線失去回應才重用。
+
+`python3 -B -m unittest discover -s tests -v` 可重跑 8 項本機驗證（包括模擬 GitHub 失去回應、舊認領失效與期限邊界）。測試使用模擬 API，不會寫遠端。GitHub 實際寫入由連線外掛驗證；本台雲端尚未配置獨立 `gh` 登入，三個帳號的端到端仍待各別驗證。
+
+**排程實測：**Dot#3 的 ChatGPT 10 分鐘排程被拒絕，實際限制為每小時最多兩次；本次未改成較慢排程，也未替其他 Dot 開啟。認領 1 小時到期不依賴排程。
