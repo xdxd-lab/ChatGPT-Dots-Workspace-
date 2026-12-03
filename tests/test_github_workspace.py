@@ -32,6 +32,7 @@ class MockGitHub:
                     raise GitHubError("simulated lost response")
             return {"object": {"sha": self.head}}
         if path.endswith("/git/trees"):
+            self.entries = data["tree"]
             self.tree = json.loads(data["tree"][0]["content"])
             return {"sha": "one-tree"}
         if method == "POST" and path.endswith("/git/commits"):
@@ -66,3 +67,25 @@ class AdapterTests(unittest.TestCase):
         op = {"type":"claim","member":"Dot#3","op_id":"once","task_id":"issue-1"}
         self.assertEqual(run(op, self.mock, lambda: NOW)["claim_id"], "once")
         self.assertEqual(len(self.mock.states), 3)
+
+
+    def test_version_folder_manifest_and_late_delivery(self):
+        first = {"type": "claim", "member": "Dot#3", "op_id": "first", "task_id": "issue-1"}
+        second = dict(first, member="Dot#2", op_id="second")
+        run(first, self.mock, lambda: NOW)
+        run(second, self.mock, lambda: END)
+        sha = "e" * 40
+        complete = dict(second, type="complete", op_id="submit2", claim_id="second",
+                        sha=sha, url="https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/commit/" + sha)
+        current = run(complete, self.mock, lambda: END)["delivery"]
+        self.assertEqual(current["path"], "完工物件/issue-1/v001__Dot-2__20261203T070000Z")
+        self.assertEqual(self.mock.entries[1]["path"], current["path"] + "/delivery.json")
+        self.assertEqual(json.loads(self.mock.entries[1]["content"]), current)
+        self.mock.lost = True
+        late = run(dict(complete, member="Dot#3", op_id="submit3", claim_id="first"),
+                   self.mock, lambda: END)["delivery"]
+        self.assertEqual(late["path"], "完工物件/issue-1/v002__Dot-3__20261203T070000Z")
+        self.assertTrue(late["late"])
+        t = self.mock.states[self.mock.head]["tasks"]["issue-1"]
+        self.assertEqual(t["completion"]["member"], "Dot#2")
+        self.assertEqual(t["deliveries"], [current, late])

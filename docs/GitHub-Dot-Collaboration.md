@@ -41,3 +41,5 @@ printf '%s\n' '{"type":"claim","member":"Dot#3","task_id":"issue-12","op_id":"do
 `python3 -B -m unittest discover -s tests -v` 可重跑本機測試（含逾時邊界、重送及多份交付）。模擬 API 測試不會寫遠端，三個帳號的端到端仍待各別驗證。
 
 **排程狀態：**Dot#3 的 30 分鐘排程已建立；Dot#1／Dot#2 須各自啟用。認領 1 小時到期不依賴掃描。
+
+**新版 CLI 驗證：** 11 項測試通過；涵蓋原作者先晚交仍可接手、另一位完成後仍能保留晚交版本、兩次交付競爭時另配版本號及操作重送。CLI 將各版 `delivery.json` 及工作狀態以同一個快轉提交寫到 `dots-state`，清單指向已驗證的固定 SHA；它不會自行複製大型模型檔案。

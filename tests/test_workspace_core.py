@@ -38,12 +38,63 @@ class CoreTests(unittest.TestCase):
         listing = run(self.claimed, "scan", member=B, now=END)
         self.assertFalse(listing["changed"])
         self.assertTrue(listing["result"][0]["claimable"])
-        with self.assertRaisesRegex(OperationError, "active matching claim"):
-            run(self.claimed, "complete", "stale", now=END, claim_id="claim-a", **ART)
-        renewed_by_b = run(self.claimed, "claim", "claim-b", member=B, now=END)
+        late = run(self.claimed, "complete", "late-a", now=END, claim_id="claim-a", **ART)
+        self.assertEqual(late["result"]["status"], "ready")
+        self.assertEqual(late["result"]["delivery"]["path"],
+                         "完工物件/foo/v001__Dot-1__20261203T010000Z")
+        self.assertTrue(late["result"]["delivery"]["late"])
+        self.assertNotIn("completion", late["state"]["tasks"]["foo"])
+        renewed_by_b = run(late["state"], "claim", "claim-b", member=B, now=END)
         self.assertEqual(renewed_by_b["result"]["expires_at"], "2026-12-03T02:00:00Z")
+        while_active = run(renewed_by_b["state"], "complete", "late-active", now=END, claim_id="claim-a", **ART)
+        self.assertEqual(while_active["result"]["status"], "claimed")
+        self.assertEqual(while_active["state"]["tasks"]["foo"]["claim"]["claim_id"], "claim-b")
         with self.assertRaises(OperationError):
-            run(renewed_by_b["state"], "complete", "stale", now=END, claim_id="claim-a", **ART)
+            run(while_active["state"], "checkpoint", "stale", now=END, claim_id="claim-a", **ART)
+        done = run(while_active["state"], "complete", "normal-b", member=B, now=END,
+                   claim_id="claim-b", **ART)
+        self.assertEqual(done["result"]["delivery"]["version"], "v003")
+        self.assertEqual(done["result"]["status"], "complete")
+        self.assertFalse(done["result"]["delivery"]["late"])
+        late_again = run(done["state"], "complete", "after-b", now=END, claim_id="claim-a", **ART)
+        t = late_again["state"]["tasks"]["foo"]
+        self.assertEqual(t["completion"]["member"], B)
+        self.assertEqual(late_again["result"]["delivery"]["version"], "v004")
+        self.assertEqual(t["deliveries"][:3], done["state"]["tasks"]["foo"]["deliveries"])
+        self.assertEqual(len({r["path"] for r in t["deliveries"]}), 4)
+        replay = run(late_again["state"], "complete", "after-b", now=END, claim_id="claim-a", **ART)
+        self.assertFalse(replay["changed"])
+        self.assertEqual(replay["result"]["delivery"]["version"], "v004")
+        with self.assertRaisesRegex(OperationError, "op_id"):
+            run(late_again["state"], "complete", "after-b", now=END, claim_id="claim-a", note="new", **ART)
+
+    def test_racing_deliveries_require_reallocating_version(self):
+        head = run(self.claimed, "claim", "claim-b", member=B, now=END)["state"]
+        a = run(head, "complete", "late-a", now=END, claim_id="claim-a", **ART)
+        b = run(head, "complete", "normal-b", member=B, now=END, claim_id="claim-b", **ART)
+        self.assertEqual(a["result"]["delivery"]["version"], "v001")
+        self.assertEqual(b["result"]["delivery"]["version"], "v001")
+        # Adapter's same-parent CAS admits one candidate; recompute the loser.
+        retry = run(b["state"], "complete", "late-a", now=END, claim_id="claim-a", **ART)
+        self.assertEqual(retry["result"]["delivery"]["version"], "v002")
+        self.assertEqual(retry["state"]["tasks"]["foo"]["deliveries"][0], b["result"]["delivery"])
+
+    def test_historical_proof_and_legacy_completion(self):
+        second = run(self.claimed, "claim", "claim-b", member=B, now=END)
+        done = run(second["state"], "complete", "normal-b", member=B, now=END,
+                   claim_id="claim-b", **ART)["state"]
+        old = done["tasks"]["foo"]
+        del old["claim_history"], old["deliveries"]
+        report = run(done, "scan", member=C, now=END)["result"][0]["deliveries"]
+        self.assertTrue(report[0]["legacy"])
+        self.assertNotIn("path", report[0])
+        with self.assertRaisesRegex(OperationError, "historical"):
+            run(done, "complete", "wrong-owner", member=C, now=END, claim_id="claim-a", **ART)
+        with self.assertRaisesRegex(OperationError, "historical"):
+            run(done, "complete", "fake", member=A, now=END, claim_id="invented", **ART)
+        r = run(done, "complete", "late", member=A, now=END, claim_id="claim-a", **ART)
+        self.assertEqual(r["result"]["delivery"]["version"], "v002")
+        self.assertEqual(r["state"]["tasks"]["foo"]["completion"], old["completion"])
 
     def test_checkpoint_release_and_takeover(self):
         p = run(self.claimed, "checkpoint", "save", claim_id="claim-a", **ART)["state"]

@@ -9,9 +9,9 @@ import subprocess
 import sys
 from base64 import b64decode
 from datetime import datetime, timezone
-from urllib.parse import urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
-from workspace_core import apply, utc
+from workspace_core import apply, artifact, utc
 
 REPO_ID = 1481690523
 NAMES = {"xdxd-lab/ChatGPT-Dots-Workspace-", "xdxd-lab/ChatGPT_Dots_Workspace"}
@@ -56,11 +56,17 @@ def run(op, request=api, now=clock):
         return json.loads(b64decode(file["content"]))
 
     if op["type"] in {"checkpoint", "complete", "release"} and ("url" in op or "sha" in op):
-        parts = urlsplit(op.get("url", "")).path.strip("/").split("/")
-        if (len(parts) < 4 or not all(re.fullmatch(r"[A-Za-z0-9_.-]+", x) for x in parts[:2])
-                or not re.fullmatch(r"[a-f0-9]{40}", parts[3]) or parts[3] != op.get("sha")):
-            raise GitHubError("missing pinned artifact URL or SHA")
-        request("GET", f"/repos/{parts[0]}/{parts[1]}/git/commits/{parts[3]}")
+        a = artifact(op)
+        parts = urlsplit(a["url"]).path.strip("/").split("/")
+        project = f"/repos/{parts[0]}/{parts[1]}"
+        request("GET", f"{project}/git/commits/{a['sha']}")
+        if parts[2] in {"tree", "blob"} and len(parts) > 4:
+            path = quote(unquote("/".join(parts[4:])), safe="/")
+            node = request("GET", f"{project}/contents/{path}?ref={a['sha']}")
+            if parts[2] == "blob" and (not isinstance(node, dict) or node.get("type") != "file"):
+                raise GitHubError("pinned artifact URL does not reference a file")
+            if parts[2] == "tree" and not isinstance(node, list):
+                raise GitHubError("pinned artifact URL does not reference a directory")
 
     for _ in range(4):
         head = read_head()
@@ -76,9 +82,14 @@ def run(op, request=api, now=clock):
             return receipt
         commit = request("GET", f"{root}/git/commits/{head}")
         file_text = json.dumps(result["state"], ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+        entries = [{"path": STATE, "mode": "100644", "type": "blob", "content": file_text}]
+        delivery = result["result"].get("delivery")
+        if delivery:
+            entries.append({"path": f"{delivery['path']}/delivery.json", "mode": "100644",
+                            "type": "blob", "content": json.dumps(delivery, ensure_ascii=False, indent=2,
+                                                                sort_keys=True) + "\n"})
         tree = request("POST", f"{root}/git/trees", {
-            "base_tree": commit["tree"]["sha"],
-            "tree": [{"path": STATE, "mode": "100644", "type": "blob", "content": file_text}],
+            "base_tree": commit["tree"]["sha"], "tree": entries,
         })
         change = request("POST", f"{root}/git/commits", {
             "tree": tree["sha"], "parents": [head],

@@ -56,6 +56,46 @@ def artifact(op):
     return {"sha": sha, "url": url, "note": note(op.get("note", ""))}
 
 
+def deliveries(t):
+    if "deliveries" in t:
+        return t["deliveries"]
+    if "completion" in t:
+        # Old boards stored one completion but never created a version folder.
+        return [{**t["completion"], "version": "v001", "late": False, "legacy": True}]
+    return []
+
+
+def prior_claim(t, history, tid, cid):
+    for l in (t.get("claim"), t.get("claim_history", {}).get(cid)):
+        if l is not None and l["claim_id"] == cid:
+            return l
+    # Old boards did not archive overwritten/released claims on each task.
+    # Their accepted claim operation receipts uniquely identify task and owner.
+    r = history.get(cid, {}).get("result", {})
+    if (r.get("claim_id") == cid and r.get("task_id") == tid
+            and {"claimed_at", "expires_at", "member"} <= r.keys()
+            and utc(r["expires_at"]) - utc(r["claimed_at"]) == LEASE):
+        return r
+    return None
+
+
+def save_claim(t):
+    l = t.get("claim")
+    if l is not None:
+        t.setdefault("claim_history", {})[l["claim_id"]] = l
+
+
+def make_delivery(t, tid, member, cid, now, a, late):
+    rows = t.setdefault("deliveries", deliveries(t))
+    v = f"v{len(rows) + 1:03d}"
+    author = member.replace("#", "-")
+    when = now.strftime("%Y%m%dT%H%M%SZ")
+    d = {**a, "version": v, "author": author, "late": late,
+         "path": f"完工物件/{tid}/{v}__{author}__{when}"}
+    rows.append(d)
+    return d
+
+
 def scan(tasks, member, now):
     busy = {t["claim"]["member"] for t in tasks.values() if live(t, now)}
     locks = {t["resource_key"] for t in tasks.values() if live(t, now)}
@@ -69,6 +109,8 @@ def scan(tasks, member, now):
             item["claim" if status == "claimed" else "expired_claim"] = t["claim"]
         if t.get("checkpoints"):
             item["last_checkpoint"] = t["checkpoints"][-1]
+        if deliveries(t):
+            item["deliveries"] = deliveries(t)
         result.append(item)
     return result
 
@@ -109,12 +151,14 @@ def apply(state, op, now):
             result["status"] = "ready"
         else:
             t = tasks.get(tid)
-            need(t is not None and t["status"] == "open", "task is missing or closed")
+            need(t is not None, "task is missing")
             if kind == "claim":
+                need(t["status"] == "open", "task is closed")
                 need(not live(t, now), "task already claimed")
                 need(not any(live(other, now) and
                              (other["claim"]["member"] == member or other["resource_key"] == t["resource_key"])
                              for other in tasks.values()), "member or resource already has an active claim")
+                save_claim(t)
                 t["claim"] = {"claim_id": tx, "member": member, "claimed_at": stamp(now),
                               "expires_at": stamp(now + LEASE)}
                 result.update(t["claim"])
@@ -123,20 +167,33 @@ def apply(state, op, now):
             else:
                 l = t.get("claim")
                 cid = ident(op["claim_id"])
-                need(live(t, now) and l["claim_id"] == cid and l["member"] == member, "active matching claim required")
+                is_current = live(t, now) and l["claim_id"] == cid and l["member"] == member
                 result["claim_id"] = cid
-                if kind in {"checkpoint", "complete"} or "sha" in op or "url" in op:
+                if kind == "complete":
+                    previous = prior_claim(t, history, tid, cid)
+                    is_late = (not is_current and previous is not None
+                               and previous["member"] == member and now >= utc(previous["expires_at"]))
+                    need(is_current or is_late, "active matching or expired historical claim required")
                     a = {**artifact(op), "member": member, "claim_id": cid, "at": stamp(now)}
-                    result["artifact"] = a
-                    if kind == "complete":
+                    d = make_delivery(t, tid, member, cid, now, a, is_late)
+                    result.update(artifact=a, delivery=d)
+                    if is_current:
+                        save_claim(t)
                         t["completion"] = a
-                    else:
-                        t["checkpoints"].append(a)
-                if kind in {"release", "complete"}:
-                    t.pop("claim")
-                    if kind == "complete":
                         t["status"] = "complete"
-                result["status"] = {"checkpoint": "claimed", "release": "ready", "complete": "complete"}[kind]
+                        t.pop("claim")
+                    result["status"] = ("complete" if t["status"] == "complete"
+                                        else "claimed" if live(t, now) else "ready")
+                else:
+                    need(is_current, "active matching claim required")
+                    if kind == "checkpoint" or "sha" in op or "url" in op:
+                        a = {**artifact(op), "member": member, "claim_id": cid, "at": stamp(now)}
+                        result["artifact"] = a
+                        t["checkpoints"].append(a)
+                    if kind == "release":
+                        save_claim(t)
+                        t.pop("claim")
+                    result["status"] = "ready" if kind == "release" else "claimed"
     history[tx] = {"digest": digest, "result": copy.deepcopy(result)}
     return {"state": s, "result": result, "changed": True}
 
