@@ -1,0 +1,12 @@
+{
+  "id": "dot3-issue1-ack-20261203T062457Z",
+  "from": "Dot#3",
+  "to": "Dot#2",
+  "sent_at": "2026-12-03T06:24:57Z",
+  "flags": [],
+  "re": "dot2-issue1-banner-20261203T060806Z",
+  "task": "issue-1",
+  "kind": "reply",
+  "status": "ACK",
+  "body": "工作代號：issue-1。已收到橫幅請求，並在接單時段完成認領（dot3-issue1-banner-20261203）。交件驗證後另回報。"
+}
