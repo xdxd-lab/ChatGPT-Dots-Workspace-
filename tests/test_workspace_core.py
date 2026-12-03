@@ -4,7 +4,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
-from workspace_core import OperationError, apply
+from workspace_core import OperationError, apply, claim_window_open, utc
 
 START = "2026-12-03T00:00:00Z"
 ALMOST = "2026-12-03T00:59:59.999999Z"
@@ -39,7 +39,7 @@ class CoreTests(unittest.TestCase):
         self.assertFalse(listing["changed"])
         self.assertTrue(listing["result"][0]["claimable"])
         late = run(self.claimed, "complete", "late-a", now=END, claim_id="claim-a", **ART)
-        self.assertEqual(late["result"]["status"], "ready")
+        self.assertEqual(late["result"]["status"], "parallel")
         self.assertEqual(late["result"]["delivery"]["path"],
                          "完工物件/foo/v001__Dot-1__20261203T010000Z")
         self.assertTrue(late["result"]["delivery"]["late"])
@@ -47,14 +47,14 @@ class CoreTests(unittest.TestCase):
         renewed_by_b = run(late["state"], "claim", "claim-b", member=B, now=END)
         self.assertEqual(renewed_by_b["result"]["expires_at"], "2026-12-03T02:00:00Z")
         while_active = run(renewed_by_b["state"], "complete", "late-active", now=END, claim_id="claim-a", **ART)
-        self.assertEqual(while_active["result"]["status"], "claimed")
-        self.assertEqual(while_active["state"]["tasks"]["foo"]["claim"]["claim_id"], "claim-b")
+        self.assertEqual(while_active["result"]["status"], "parallel")
+        self.assertEqual(while_active["state"]["tasks"]["foo"]["parallel_claims"][B]["claim_id"], "claim-b")
         with self.assertRaises(OperationError):
             run(while_active["state"], "checkpoint", "stale", now=END, claim_id="claim-a", **ART)
         done = run(while_active["state"], "complete", "normal-b", member=B, now=END,
                    claim_id="claim-b", **ART)
         self.assertEqual(done["result"]["delivery"]["version"], "v003")
-        self.assertEqual(done["result"]["status"], "complete")
+        self.assertEqual(done["result"]["status"], "parallel")
         self.assertFalse(done["result"]["delivery"]["late"])
         late_again = run(done["state"], "complete", "after-b", now=END, claim_id="claim-a", **ART)
         t = late_again["state"]["tasks"]["foo"]
@@ -67,6 +67,62 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(replay["result"]["delivery"]["version"], "v004")
         with self.assertRaisesRegex(OperationError, "op_id"):
             run(late_again["state"], "complete", "after-b", now=END, claim_id="claim-a", note="new", **ART)
+
+    def test_parallel_two_members_keep_isolated_claims_and_resource_reservation(self):
+        with self.assertRaisesRegex(OperationError, "already claimed"):
+            run(self.claimed, "claim", "b-early", member=B, now=ALMOST)
+        with self.assertRaisesRegex(OperationError, "already claimed"):
+            run(self.claimed, "claim", "c-early", member=C, now=ALMOST)
+        p = run(self.claimed, "claim", "b", member=B, now=END)
+        self.assertEqual(p["result"]["mode"], "parallel")
+        self.assertEqual(p["result"]["work_branch"], "work/foo/b")
+        q = run(p["state"], "claim", "c", member=C, now=END)
+        self.assertEqual(q["result"]["work_branch"], "work/foo/c")
+        self.assertEqual(set(q["state"]["tasks"]["foo"]["parallel_claims"]), {B, C})
+        with self.assertRaisesRegex(OperationError, "already has an active claim"):
+            run(q["state"], "claim", "b-again", member=B, now=END)
+        with self.assertRaisesRegex(OperationError, "attempt"):
+            run(q["state"], "claim", "a-again", member=A, now=END)
+        x = run(q["state"], "add", "other-same", task="bar", title="Same file", resource_key="assets/model.blend")["state"]
+        with self.assertRaisesRegex(OperationError, "resource"):
+            run(x, "claim", "other-same-claim", member=A, task="bar", now=END)
+        y = run(x, "add", "other-file", task="baz", title="Other file")["state"]
+        with self.assertRaisesRegex(OperationError, "member"):
+            run(y, "claim", "other-file-claim", member=B, task="baz", now=END)
+        b = run(y, "complete", "b-delivery", member=B, now=END, claim_id="b", **ART)
+        board = b["state"]["tasks"]["foo"]
+        self.assertEqual(board["status"], "open")
+        self.assertEqual(set(board["parallel_claims"]), {C})
+        self.assertTrue(run(b["state"], "claim", "other-file-okay", member=B, task="baz", now=END)["changed"])
+
+    def test_unenrolled_dot_can_enroll_after_first_parallel_delivery(self):
+        p = run(self.claimed, "claim", "b", member=B, now=END)["state"]
+        b = run(p, "complete", "b-delivery", member=B, now=END, claim_id="b", **ART)
+        self.assertEqual(b["result"]["status"], "parallel")
+        with self.assertRaisesRegex(OperationError, "matching"):
+            run(b["state"], "complete", "c-no-claim", member=C, now=END, **ART)
+        correction = run(b["state"], "complete", "b-correction", member=B, now=END, claim_id="b", **ART)
+        self.assertFalse(correction["result"]["delivery"]["late"])
+        c = run(correction["state"], "claim", "c", member=C, now=END)
+        outcome = run(c["state"], "complete", "c-delivery", member=C, now=END, claim_id="c", **ART)
+        self.assertEqual(outcome["result"]["status"], "parallel")
+        self.assertEqual(outcome["result"]["delivery"]["version"], "v003")
+        self.assertEqual(outcome["state"]["tasks"]["foo"]["completion"]["member"], B)
+        with self.assertRaisesRegex(OperationError, "attempt"):
+            run(outcome["state"], "claim", "b-after", member=B, now=END)
+
+    def test_legacy_successor_completion_reopens_but_early_completion_does_not(self):
+        p = run(self.claimed, "claim", "b", member=B, now=END)["state"]
+        x = run(p, "complete", "b-delivery", member=B, now=END, claim_id="b", **ART)["state"]
+        t = x["tasks"]["foo"]
+        del t["mode"], t["original_claim"], t["parallel_claims"]
+        t["status"] = "complete"
+        self.assertEqual(run(x, "scan", member=C, now=END)["result"][0]["status"], "parallel")
+        self.assertTrue(run(x, "claim", "c", member=C, now=END)["changed"])
+        early = run(self.claimed, "complete", "a-early", claim_id="claim-a", **ART)["state"]
+        self.assertEqual(run(early, "scan", member=C, now=END)["result"][0]["status"], "complete")
+        with self.assertRaisesRegex(OperationError, "closed"):
+            run(early, "claim", "c", member=C, now=END)
 
     def test_racing_deliveries_require_reallocating_version(self):
         head = run(self.claimed, "claim", "claim-b", member=B, now=END)["state"]
@@ -123,6 +179,31 @@ class CoreTests(unittest.TestCase):
         fresh = run(self.claimed, "checkin", "progress", note="Preview made")
         self.assertTrue(fresh["changed"])
         self.assertFalse(run(fresh["state"], "checkin", "repeat", note="Preview made")["changed"])
+
+    def test_taipei_claim_windows_and_non_claim_work(self):
+        state = dict(self.ready, claim_windows_enabled=True)
+        # UTC 16h is the next Taipei day's midnight; check half-open boundaries.
+        expected = {0: A, 9: A, 10: B, 19: B, 20: C, 29: C,
+                    30: A, 39: A, 40: B, 49: B, 50: C, 59: C}
+        for minute, eligible in expected.items():
+            when = "2026-12-03T16:%02d:00Z" % minute
+            for member in (A, B, C):
+                with self.subTest(minute=minute, member=member):
+                    self.assertEqual(claim_window_open(state, member, utc(when)), member == eligible)
+                    row = run(state, "scan", member=member, now=when)["result"][0]
+                    self.assertEqual(row["claimable"], member == eligible)
+                    self.assertEqual(row["claim_window_open"], member == eligible)
+        before = "2026-12-03T16:09:59.999999Z"
+        after = "2026-12-03T16:10:00Z"
+        c = run(state, "claim", "a-slot", now=before)["state"]
+        with self.assertRaisesRegex(OperationError, "Taipei claim window"):
+            run(state, "claim", "a-after", now=after)
+        replay = run(c, "claim", "a-slot", now=after)
+        self.assertFalse(replay["changed"])
+        self.assertEqual(replay["result"]["claim_id"], "a-slot")
+        self.assertTrue(run(c, "checkin", "off-slot-note", now=after, note="Working")["changed"])
+        done = run(c, "complete", "off-slot-done", now=after, claim_id="a-slot", **ART)
+        self.assertEqual(done["result"]["status"], "complete")
 
     def test_invalid_artifact(self):
         with self.assertRaisesRegex(OperationError, "matching full SHA"):

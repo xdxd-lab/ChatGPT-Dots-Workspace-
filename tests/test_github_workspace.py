@@ -89,3 +89,13 @@ class AdapterTests(unittest.TestCase):
         t = self.mock.states[self.mock.head]["tasks"]["issue-1"]
         self.assertEqual(t["completion"]["member"], "Dot#2")
         self.assertEqual(t["deliveries"], [current, late])
+
+
+    def test_claim_crossing_window_aborts_without_publishing(self):
+        self.mock.states[self.mock.head]["claim_windows_enabled"] = True
+        values = iter(["2026-12-03T06:09:59Z", "2026-12-03T06:10:00Z"])
+        head = self.mock.head
+        op = {"type":"claim", "member":"Dot#1", "op_id":"cutoff", "task_id":"issue-1"}
+        with self.assertRaisesRegex(GitHubError, "window ended"):
+            run(op, self.mock, lambda: next(values))
+        self.assertEqual(self.mock.head, head)

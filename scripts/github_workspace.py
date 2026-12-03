@@ -11,7 +11,7 @@ from base64 import b64decode
 from datetime import datetime, timezone
 from urllib.parse import quote, unquote, urlsplit
 
-from workspace_core import apply, artifact, utc
+from workspace_core import apply, artifact, claim_window_open, utc
 
 REPO_ID = 1481690523
 NAMES = {"xdxd-lab/ChatGPT-Dots-Workspace-", "xdxd-lab/ChatGPT_Dots_Workspace"}
@@ -76,7 +76,7 @@ def run(op, request=api, now=clock):
             receipt = result["result"]
             if op["type"] == "claim":
                 task = old["tasks"][op["task_id"]]
-                claim = task.get("claim", {})
+                claim = task.get("parallel_claims", {}).get(op["member"]) or task.get("claim", {})
                 if claim.get("claim_id") != op.get("op_id") or utc(now()) >= utc(receipt["expires_at"]):
                     raise GitHubError("claim replay is no longer active; do not start work")
             return receipt
@@ -95,6 +95,8 @@ def run(op, request=api, now=clock):
             "tree": tree["sha"], "parents": [head],
             "message": f"Workspace {op['type']} {op['member']} {op['op_id']}",
         })
+        if op["type"] == "claim" and not claim_window_open(old, op["member"], utc(now())):
+            raise GitHubError("Taipei claim window ended before ref update; try again in your next window")
         try:
             moved = request("PATCH", ref, {"sha": change["sha"], "force": False})
             if moved.get("object", {}).get("sha") != change["sha"]:

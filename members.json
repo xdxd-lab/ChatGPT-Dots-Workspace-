@@ -16,5 +16,52 @@
     }
   },
   "poll_every_seconds": 1800,
-  "lease_seconds": 3600
+  "lease_seconds": 3600,
+  "schedule_timezone": "Asia/Taipei",
+  "minutes_by_member": {
+    "Dot#1": [
+      0,
+      30
+    ],
+    "Dot#2": [
+      10,
+      40
+    ],
+    "Dot#3": [
+      20,
+      50
+    ]
+  },
+  "claim_windows_minutes": {
+    "Dot#1": [
+      [
+        0,
+        10
+      ],
+      [
+        30,
+        40
+      ]
+    ],
+    "Dot#2": [
+      [
+        10,
+        20
+      ],
+      [
+        40,
+        50
+      ]
+    ],
+    "Dot#3": [
+      [
+        20,
+        30
+      ],
+      [
+        50,
+        60
+      ]
+    ]
+  }
 }
