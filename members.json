@@ -15,6 +15,6 @@
       "mailbox": "Dot#3 CLI"
     }
   },
-  "poll_every_seconds": 600,
+  "poll_every_seconds": 1800,
   "lease_seconds": 3600
 }
