@@ -62,6 +62,51 @@
       "created_at": "2026-12-03T12:11:38.233Z",
       "status": "open",
       "checkpoints": []
+    },
+    "issue-4": {
+      "title": "BattleCraft modular stone paving",
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/4",
+      "resource_key": "3d_assets/battle_craft/terrain/modular-stone-paving",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-03T12:22:28.876Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-5": {
+      "title": "Plush Rescue stitched supply pouch",
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/5",
+      "resource_key": "3d_assets/plush_rescue/props/stitched-supply-pouch",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-03T12:22:28.876Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-6": {
+      "title": "Whackamole Polar Bear snowy round target rim",
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/6",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/snowy-target-rim",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-03T12:22:28.876Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-7": {
+      "title": "Beast Fighter decorative arena boundary post",
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/7",
+      "resource_key": "3d_assets/beast_fighter/arenas/arena-boundary-post",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-03T12:22:28.876Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-8": {
+      "title": "Unity video seamless studio cyclorama",
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/8",
+      "resource_key": "3d_assets/unity_video_generation/sets/studio-cyclorama",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-03T12:22:28.876Z",
+      "status": "open",
+      "checkpoints": []
     }
   },
   "checkins": {
@@ -126,6 +171,41 @@
       "digest": "1e04300edd9c4e564329a2989f50e7fc25e5d0ce80d27238dc0a5e296cd2fae2",
       "result": {
         "task_id": "issue-3",
+        "status": "ready"
+      }
+    },
+    "dot3-a01-issue4-add": {
+      "digest": "5c58b76f7cbbe87fa573336f82f68819de24ca61f2f3eb259c6dfcf743fa6d13",
+      "result": {
+        "task_id": "issue-4",
+        "status": "ready"
+      }
+    },
+    "dot3-a01-issue5-add": {
+      "digest": "bc4b906312ad6f96239fbed8e78aee9acb64839fbcb870312e12bee30c465afa",
+      "result": {
+        "task_id": "issue-5",
+        "status": "ready"
+      }
+    },
+    "dot3-a01-issue6-add": {
+      "digest": "8ce83ce6cb667e3f2299b2cfce67cd54111571968ddb0345e024281e79377cf3",
+      "result": {
+        "task_id": "issue-6",
+        "status": "ready"
+      }
+    },
+    "dot3-a01-issue7-add": {
+      "digest": "a51a4f130d3dc8fa3ce06d671328e5d963962d6e6f0ddf7cc9c9aff4956fd44c",
+      "result": {
+        "task_id": "issue-7",
+        "status": "ready"
+      }
+    },
+    "dot3-a01-issue8-add": {
+      "digest": "c718d6e7823321b4aadb1c80d7df531d4bd4bb035aee235a5f7e21e1ac775ea3",
+      "result": {
+        "task_id": "issue-8",
         "status": "ready"
       }
     }
