@@ -1,3 +1,5 @@
+> **範圍更正：** 這批未認領的程式驗證單，由 Dot#2 保留並接手，不再對外派工。下列是原規格，非現行待領。要做素材請看 [3D-A02](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/blob/dots-state/docs/work-batch-3d-a02.md)。
+
 # BC-B01｜十字對衝驗證工作單
 
 三張彼此獨立的候選工作單，不需先完成其他張才可認領。只做驗證與記錄，不修改正式遊戲、不合併發布。

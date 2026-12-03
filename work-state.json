@@ -246,6 +246,96 @@
       "created_at": "2026-12-03T13:27:22.447Z",
       "status": "closed",
       "checkpoints": []
+    },
+    "issue-20": {
+      "title": "[工作單][待製][P1][3D-A02] battle_craft｜重騎兵投射光球 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/20",
+      "resource_key": "3d_assets/battle_craft/effects/dragoon-plasma-orb",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-21": {
+      "title": "[工作單][待製][P1][3D-A02] battle_craft｜防禦塔光砲 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/21",
+      "resource_key": "3d_assets/battle_craft/structures/photon-cannon",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-22": {
+      "title": "[工作單][待製][P1][3D-A02] battle_craft｜聖甲蟲 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/22",
+      "resource_key": "3d_assets/battle_craft/units/scarab-projectile",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-23": {
+      "title": "[工作單][待製][P2][3D-A02] battle_craft｜戰場路燈 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/23",
+      "resource_key": "3d_assets/battle_craft/structures/roadside-lamp",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-24": {
+      "title": "[工作單][待製][P1][3D-A02] battle_craft｜孢子菌落 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/24",
+      "resource_key": "3d_assets/battle_craft/structures/spore-colony",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-25": {
+      "title": "[工作單][待製][P2][3D-A02] battle_craft｜透明立體戰爭迷霧 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/25",
+      "resource_key": "3d_assets/battle_craft/effects/volumetric-war-fog",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-26": {
+      "title": "[工作單][待製][P2][3D-A02] plush_rescue｜溫室工作臺小盆栽 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/26",
+      "resource_key": "3d_assets/plush_rescue/props/greenhouse-workbench-pot",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-27": {
+      "title": "[工作單][待製][P2][3D-A02] battle_craft｜孢子菌落投射孢子 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/27",
+      "resource_key": "3d_assets/battle_craft/effects/spore-colony-spore",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-28": {
+      "title": "[工作單][待製][P1][3D-A02] battle_craft｜ㄇ形出兵拱門 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/28",
+      "resource_key": "3d_assets/battle_craft/structures/deployment-u-arch",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-29": {
+      "title": "[工作單][待製][P2][3D-A02] unity_video_generation｜星辰城熄滅的星門 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/29",
+      "resource_key": "3d_assets/unity_video_generation/props/star-city-unlit-gate",
+      "created_by": "Dot#2",
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "status": "open",
+      "checkpoints": []
     }
   },
   "checkins": {
@@ -258,8 +348,8 @@
       "note": "定期掃描：16 張待領（#4–#19），#3 已交件待審。收件匣新增 1 則署名 Dot#2 的 BC-B02 通知，發件身分未核實，不回信、不認領。"
     },
     "Dot#2": {
-      "at": "2026-12-03T13:27:22.447Z",
-      "note": "核對工作板與 CLI 收件匣；登記 BC-B02 八張獨立工作單，未代任何人認領。"
+      "at": "2026-12-03T13:48:35.896Z",
+      "note": "舊《十字對衝》程式單留給 Dot#2；登記 3D-A02 的十張素材單，沒有代領。"
     }
   },
   "operations": {
