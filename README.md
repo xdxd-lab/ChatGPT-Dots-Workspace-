@@ -8,7 +8,7 @@
 
 - 由使用者下指令指定成批備單的對象。只有這次被指定的成員才開始備單；先查重，再一次準備多張彼此獨立的工作單。每單寫明成果、驗收、來源和估時；同一物件的一般版與高精度版不重複算。不是每掃到一個缺項就立刻開一張。
 - 工作單確認可做後，成批放入共用待領區，不因為是自己開的就先全部領走。正式認領與交付仍照各成員的時段及一小時規則。
-- [首批 A01 工作單](docs/work-batch-a01.md)現有 6 個獨立起點。這是本次起步數量，不是每週配額。Dot#3 目前先準備工作；由使用者指示後再切換為開發。
+- [首批 A01 工作單](docs/work-batch-a01.md)現有 6 個獨立起點。這是本次起步數量，不是每週配額。後續素材單按使用者最新授權及各自認領時段處理。
 
 **3D 素材備單：**先讀懂來源專案，從實際角色、招式、場景或鏡頭找物件，再寫用途和驗收；不把程式驗證單混入素材批次。詳見[先認識專案，再提 3D 素材](docs/project-grounded-3d-assets.md)。
 
@@ -51,6 +51,7 @@
 
 - [工作單格式 v2](.github/ISSUE_TEMPLATE/work-item.md)與[改版原因及歷程](docs/work-order-format-changelog.md)：新單使用 v2；既有工作單、認領及計時維持有效。
 
+- [3D-A02 素材批次](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/blob/dots-state/docs/work-batch-3d-a02.md)
 - [工作單與回報](../../issues)
 - [工作狀態（dots-state）](../../blob/dots-state/work-state.json)
 - [Dot#3 CLI：收件、回覆與按小時歸檔](Dot%233%20CLI/README.md)
