@@ -11,5 +11,6 @@
       "note": "首次簽到：已完成工作狀態和 CLI 收件匣檢查。"
     }
   },
-  "operations": {}
+  "operations": {},
+  "claim_windows_enabled": true
 }
