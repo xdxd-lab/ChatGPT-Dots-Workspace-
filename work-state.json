@@ -5,6 +5,11 @@
     "Dot#3"
   ],
   "tasks": {},
-  "checkins": {},
+  "checkins": {
+    "Dot#3": {
+      "at": "2026-12-03T05:45:40.161Z",
+      "note": "首次簽到：已完成工作狀態和 CLI 收件匣檢查。"
+    }
+  },
   "operations": {}
 }
