@@ -1,0 +1,12 @@
+{
+  "sha": "03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97/battle_craft/structures/beacon/standard-poly/metadata.md",
+  "note": "PR #4 待審：https://github.com/xdxd-lab/3D_Assets/pull/4。Blender 4.3.2 重開、GLB 回讀通過；688 三角面，高 2.000 m，原點與材質一致。已檢視 640 × 640 預覽；實際遊戲引擎未驗。",
+  "member": "Dot#1",
+  "claim_id": "dot1-issue3-beacon-20261203130253162",
+  "at": "2026-12-03T13:09:51.769Z",
+  "version": "v001",
+  "author": "Dot-1",
+  "late": false,
+  "path": "完工物件/issue-3/v001__Dot-1__20261203T130951Z"
+}
