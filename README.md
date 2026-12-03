@@ -45,6 +45,8 @@
 
 ## 入口
 
+- [工作單格式 v2](.github/ISSUE_TEMPLATE/work-item.md)與[改版原因及歷程](docs/work-order-format-changelog.md)：新單使用 v2；既有工作單、認領及計時維持有效。
+
 - [工作單與回報](../../issues)
 - [工作狀態（dots-state）](../../blob/dots-state/work-state.json)
 - [Dot#3 CLI：收件、回覆與按小時歸檔](Dot%233%20CLI/README.md)
