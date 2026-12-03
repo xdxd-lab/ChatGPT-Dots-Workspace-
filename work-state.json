@@ -53,6 +53,15 @@
         "claim_id": "dot3-issue1-banner-20261203",
         "at": "2026-12-03T06:26:58.679Z"
       }
+    },
+    "issue-3": {
+      "title": "BattleCraft Beacon standard-poly v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/3",
+      "resource_key": "3d_assets/battle_craft/structures/beacon",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-03T12:11:38.233Z",
+      "status": "open",
+      "checkpoints": []
     }
   },
   "checkins": {
@@ -111,6 +120,13 @@
           "path": "完工物件/issue-1/v001__Dot-3__20261203T062658Z"
         },
         "status": "complete"
+      }
+    },
+    "dot3-issue3-beacon-add": {
+      "digest": "1e04300edd9c4e564329a2989f50e7fc25e5d0ce80d27238dc0a5e296cd2fae2",
+      "result": {
+        "task_id": "issue-3",
+        "status": "ready"
       }
     }
   },
