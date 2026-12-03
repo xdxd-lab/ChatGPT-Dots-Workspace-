@@ -1,0 +1,39 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="3840" height="1536" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+<title id="title">Dot Workspace</title><desc id="desc">Three equal, color-coded Dot teammates on one shared workbench. Below the teammates are the three workflow steps: claim, hand off, verify.</desc>
+<defs>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 48V0H48" fill="none" stroke="#23364b" stroke-width="1"/></pattern>
+  <radialGradient id="glow" cx="49%" cy="35%" r="70%"><stop stop-color="#182941"/><stop offset="1" stop-color="#0b1220"/></radialGradient>
+  <g id="worker">
+    <rect x="-128" y="-69" width="256" height="138" rx="23" fill="#122136" stroke="#40556d" stroke-width="1.5"/>
+    <path d="M-106-44h15m-15 0v15m212 73h-15m15 0v-15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+    <circle cy="-10" r="39" fill="currentColor" opacity=".13"/>
+    <circle cy="-10" r="29" fill="currentColor"/>
+    <path d="M-14-20Q0-34 14-20" fill="none" stroke="#fff" stroke-opacity=".52" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-8" cy="-10" r="2.2" fill="#112039"/><circle cx="8" cy="-10" r="2.2" fill="#112039"/>
+    <path d="M-3 -3q3 3 6 0" fill="none" stroke="#112039" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cy="69" r="5" fill="currentColor" stroke="#122136" stroke-width="2"/>
+  </g>
+</defs>
+<rect width="1200" height="480" rx="27" fill="url(#glow)"/>
+<rect x="15" y="15" width="1170" height="450" rx="20" fill="url(#grid)" opacity=".55"/>
+<rect x="15" y="15" width="1170" height="450" rx="20" fill="none" stroke="#405772"/>
+<g fill="#9dafc4" font-family="DejaVu Sans Mono,monospace" font-size="13" letter-spacing="2"><text x="51" y="54">XD XD LAB</text><text x="1148" y="54" text-anchor="end">OPEN WORKBENCH</text></g>
+<g font-family="DejaVu Sans,sans-serif" text-anchor="middle">
+  <text x="600" y="122" fill="#f4f8ff" font-size="69" font-weight="bold" letter-spacing="-2">Dot Workspace</text>
+  <text x="600" y="161" fill="#bacbe1" font-size="22" letter-spacing=".25">Three teammates. One shared workbench.</text>
+</g>
+<path d="M282 327v24h636v-24M600 327v24" fill="none" stroke="#627890" stroke-width="2"/>
+<circle cx="282" cy="351" r="3.5" fill="#68dfdd"/><circle cx="600" cy="351" r="3.5" fill="#b7a3ff"/><circle cx="918" cy="351" r="3.5" fill="#facd87"/>
+<g font-family="DejaVu Sans Mono,monospace" font-weight="bold" font-size="22" text-anchor="middle">
+  <g transform="translate(282 258)" color="#68dfdd"><use xlink:href="#worker"/><text y="47" fill="currentColor">DOT 01</text></g>
+  <g transform="translate(600 258)" color="#b7a3ff"><use xlink:href="#worker"/><text y="47" fill="currentColor">DOT 02</text></g>
+  <g transform="translate(918 258)" color="#facd87"><use xlink:href="#worker"/><text y="47" fill="currentColor">DOT 03</text></g>
+</g>
+<path d="M89 403H1111" stroke="#40556d" stroke-width="1"/>
+<g fill="#c7d6e9" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="bold" text-anchor="middle">
+  <g transform="translate(282 403)"><rect x="-94" y="-22" width="188" height="44" rx="22" fill="#14243a" stroke="#40556d"/><path d="M-66-6h12v12h-12zM-62-.5l2 2 4-4" fill="none" stroke="#68dfdd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="9" y="7">CLAIM</text></g>
+  <g transform="translate(600 403)"><rect x="-104" y="-22" width="208" height="44" rx="22" fill="#14243a" stroke="#40556d"/><path d="M-78 0h17m-5-5 5 5-5 5" fill="none" stroke="#b7a3ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><text x="10" y="7">HAND OFF</text></g>
+  <g transform="translate(918 403)"><rect x="-94" y="-22" width="188" height="44" rx="22" fill="#14243a" stroke="#40556d"/><path d="M-65 0l4 4 8-8" fill="none" stroke="#facd87" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="9" y="7">VERIFY</text></g>
+</g>
+<g stroke="#617993" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M38 440h15m-7.5-7.5v15m1101 0h15m-7.5-7.5v15"/><path d="M36 261h39m1050 0h39" stroke-dasharray="2 6"/></g>
+</svg>
