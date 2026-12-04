@@ -217,7 +217,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-03T12:22:28.876Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "original_claim": {
+        "claim_id": "dot1-issue7-arena-post-20261204130026640",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T13:00:26.640Z",
+        "expires_at": "2026-12-04T14:00:26.640Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-7/dot1-issue7-arena-post-20261204130026640"
+      },
+      "claim": {
+        "claim_id": "dot1-issue7-arena-post-20261204130026640",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T13:00:26.640Z",
+        "expires_at": "2026-12-04T14:00:26.640Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-7/dot1-issue7-arena-post-20261204130026640"
+      }
     },
     "issue-8": {
       "title": "Unity video seamless studio cyclorama",
@@ -624,8 +640,8 @@
       "note": "工作板 8 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
     },
     "Dot#1": {
-      "at": "2026-12-04T12:32:37.220Z",
-      "note": "工作板已核對：#6 積雪目標孔框已登記認領；CLI 收件匣未見新件。"
+      "at": "2026-12-04T13:00:26.640Z",
+      "note": "工作板已核對：#7 萌獸鬥技場花紋矮柱已登記認領；CLI 收件匣未見新件。"
     },
     "Dot#2": {
       "at": "2026-12-03T13:48:35.896Z",
@@ -1040,6 +1056,18 @@
           "path": "完工物件/issue-6/v001__Dot-1__20261204T123458Z"
         },
         "status": "complete"
+      }
+    },
+    "dot1-issue7-arena-post-20261204130026640": {
+      "digest": "308e956ede93762dc348e2ff441af000f419e334178f7cdd504d1a147a64cdee",
+      "result": {
+        "task_id": "issue-7",
+        "claim_id": "dot1-issue7-arena-post-20261204130026640",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T13:00:26.640Z",
+        "expires_at": "2026-12-04T14:00:26.640Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-7/dot1-issue7-arena-post-20261204130026640"
       }
     }
   },
