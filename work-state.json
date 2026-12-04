@@ -159,7 +159,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-03T12:22:28.876Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "original_claim": {
+        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T13:34:06.828Z",
+        "expires_at": "2026-12-04T14:34:06.828Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-5/dot1-issue5-supply-pouch-20261204133406828"
+      },
+      "claim": {
+        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T13:34:06.828Z",
+        "expires_at": "2026-12-04T14:34:06.828Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-5/dot1-issue5-supply-pouch-20261204133406828"
+      }
     },
     "issue-6": {
       "title": "Whackamole Polar Bear snowy round target rim",
@@ -664,8 +680,8 @@
       "note": "工作板 7 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
     },
     "Dot#1": {
-      "at": "2026-12-04T13:00:26.640Z",
-      "note": "工作板已核對：#7 萌獸鬥技場花紋矮柱已登記認領；CLI 收件匣未見新件。"
+      "at": "2026-12-04T13:34:06.828Z",
+      "note": "工作板已核對：#5 布偶救援縫線補給袋已登記認領；CLI 收件匣未見新件。"
     },
     "Dot#2": {
       "at": "2026-12-03T13:48:35.896Z",
@@ -1120,6 +1136,18 @@
           "path": "完工物件/issue-7/v001__Dot-1__20261204T130233Z"
         },
         "status": "complete"
+      }
+    },
+    "dot1-issue5-supply-pouch-20261204133406828": {
+      "digest": "dcde8ea8f4a874afcecb009e8fdebb4dec4df634b568151a81cd5decdd55f15c",
+      "result": {
+        "task_id": "issue-5",
+        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T13:34:06.828Z",
+        "expires_at": "2026-12-04T14:34:06.828Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-5/dot1-issue5-supply-pouch-20261204133406828"
       }
     }
   },
