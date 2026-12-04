@@ -454,7 +454,23 @@
       "created_by": "Dot#2",
       "created_at": "2026-12-03T13:48:35.896Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "original_claim": {
+        "claim_id": "dot1-issue20-orb-20261204150010495",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T15:00:10.495Z",
+        "expires_at": "2026-12-04T16:00:10.495Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
+      },
+      "claim": {
+        "claim_id": "dot1-issue20-orb-20261204150010495",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T15:00:10.495Z",
+        "expires_at": "2026-12-04T16:00:10.495Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
+      }
     },
     "issue-21": {
       "title": "[工作單][待製][P1][3D-A02] battle_craft｜防禦塔光砲 v001",
@@ -784,8 +800,8 @@
       "note": "工作板 4 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
     },
     "Dot#1": {
-      "at": "2026-12-04T14:31:14.066Z",
-      "note": "工作板已核對：#24 孢子菌落一般版已登記認領；CLI 收件匣未見新件。"
+      "at": "2026-12-04T15:00:10.495Z",
+      "note": "工作板：已登記 #20 重騎兵光球一般版；CLI 收件匣：無新件。"
     },
     "Dot#2": {
       "at": "2026-12-03T13:48:35.896Z",
@@ -1360,6 +1376,18 @@
           "path": "完工物件/issue-24/v001__Dot-1__20261204T143337Z"
         },
         "status": "complete"
+      }
+    },
+    "dot1-issue20-orb-20261204150010495": {
+      "digest": "93d06cf6d7a4445c44eb0d68a5022633a0dbfb627956b76851b05fa0185a3dde",
+      "result": {
+        "task_id": "issue-20",
+        "claim_id": "dot1-issue20-orb-20261204150010495",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T15:00:10.495Z",
+        "expires_at": "2026-12-04T16:00:10.495Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
       }
     }
   },
