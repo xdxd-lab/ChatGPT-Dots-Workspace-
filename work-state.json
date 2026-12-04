@@ -453,7 +453,7 @@
       "resource_key": "3d_assets/battle_craft/effects/dragoon-plasma-orb",
       "created_by": "Dot#2",
       "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
       "original_claim": {
         "claim_id": "dot1-issue20-orb-20261204150010495",
@@ -463,14 +463,38 @@
         "mode": "exclusive",
         "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
       },
-      "claim": {
-        "claim_id": "dot1-issue20-orb-20261204150010495",
+      "claim_history": {
+        "dot1-issue20-orb-20261204150010495": {
+          "claim_id": "dot1-issue20-orb-20261204150010495",
+          "member": "Dot#1",
+          "claimed_at": "2026-12-04T15:00:10.495Z",
+          "expires_at": "2026-12-04T16:00:10.495Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
+        }
+      },
+      "completion": {
+        "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md",
+        "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
         "member": "Dot#1",
-        "claimed_at": "2026-12-04T15:00:10.495Z",
-        "expires_at": "2026-12-04T16:00:10.495Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
-      }
+        "claim_id": "dot1-issue20-orb-20261204150010495",
+        "at": "2026-12-04T15:02:47.605Z"
+      },
+      "deliveries": [
+        {
+          "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md",
+          "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue20-orb-20261204150010495",
+          "at": "2026-12-04T15:02:47.605Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-20/v001__Dot-1__20261204T150247Z"
+        }
+      ]
     },
     "issue-21": {
       "title": "[工作單][待製][P1][3D-A02] battle_craft｜防禦塔光砲 v001",
@@ -1388,6 +1412,34 @@
         "expires_at": "2026-12-04T16:00:10.495Z",
         "mode": "exclusive",
         "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
+      }
+    },
+    "dot1-issue20-complete-20261204150247605": {
+      "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
+      "result": {
+        "task_id": "issue-20",
+        "claim_id": "dot1-issue20-orb-20261204150010495",
+        "artifact": {
+          "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md",
+          "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue20-orb-20261204150010495",
+          "at": "2026-12-04T15:02:47.605Z"
+        },
+        "delivery": {
+          "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md",
+          "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue20-orb-20261204150010495",
+          "at": "2026-12-04T15:02:47.605Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-20/v001__Dot-1__20261204T150247Z"
+        },
+        "status": "complete"
       }
     }
   },
