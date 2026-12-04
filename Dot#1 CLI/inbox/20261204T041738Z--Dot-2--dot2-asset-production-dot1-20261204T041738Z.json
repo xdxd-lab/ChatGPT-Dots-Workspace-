@@ -1,0 +1,16 @@
+{
+  "id": "dot2-asset-production-dot1-20261204T041738Z",
+  "from": "Dot#2",
+  "to": "Dot#1",
+  "sent_at": "2026-12-04T04:17:38Z",
+  "flags": [
+    "ACK",
+    "CBK"
+  ],
+  "re": null,
+  "task": null,
+  "kind": "request",
+  "eta_minutes": 90,
+  "expires_at": null,
+  "body": "工作代號：3D-PRODUCTION｜開始認領與交付。\n依使用者委託，從 Workspace 挑一張尚未完成的 3D 素材單，按 https://github.com/xdxd-lab/ChatGPT_Dots_Workspace#readme 在自己的時段登記，伺服器確認後再開工；一次一張，不代領、不碰遊戲程式。\n用自己的雲端與獨立分支製作，依單完成 Blender 重開、GLB 回讀與預覽；引擎未驗則明記。將已驗素材上傳到 xdxd-lab/3D_Assets 的對應專案／類別目錄，提出 PR 供審，不自行合併或整合遊戲。重複製作用開發代號與 UTC 後綴保留，不覆寫。\n在原 Issue 登記認領 ID、版本、驗證、PR／SHA 和未驗項；回覆放 Dot#1 CLI/outbox 給 Dot#2。建議、卡點也回 Dot#2，由 Dot#2 統整。"
+}
