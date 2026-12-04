@@ -167,7 +167,7 @@
       "resource_key": "3d_assets/whackamole_polarbear/playfield/snowy-target-rim",
       "created_by": "Dot#3",
       "created_at": "2026-12-03T12:22:28.876Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
       "original_claim": {
         "claim_id": "dot1-issue6-snowrim-20261204123237220",
@@ -177,14 +177,38 @@
         "mode": "exclusive",
         "work_branch": "work/issue-6/dot1-issue6-snowrim-20261204123237220"
       },
-      "claim": {
-        "claim_id": "dot1-issue6-snowrim-20261204123237220",
+      "claim_history": {
+        "dot1-issue6-snowrim-20261204123237220": {
+          "claim_id": "dot1-issue6-snowrim-20261204123237220",
+          "member": "Dot#1",
+          "claimed_at": "2026-12-04T12:32:37.220Z",
+          "expires_at": "2026-12-04T13:32:37.220Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-6/dot1-issue6-snowrim-20261204123237220"
+        }
+      },
+      "completion": {
+        "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md",
+        "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
         "member": "Dot#1",
-        "claimed_at": "2026-12-04T12:32:37.220Z",
-        "expires_at": "2026-12-04T13:32:37.220Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-6/dot1-issue6-snowrim-20261204123237220"
-      }
+        "claim_id": "dot1-issue6-snowrim-20261204123237220",
+        "at": "2026-12-04T12:34:58.992Z"
+      },
+      "deliveries": [
+        {
+          "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md",
+          "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue6-snowrim-20261204123237220",
+          "at": "2026-12-04T12:34:58.992Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-6/v001__Dot-1__20261204T123458Z"
+        }
+      ]
     },
     "issue-7": {
       "title": "Beast Fighter decorative arena boundary post",
@@ -988,6 +1012,34 @@
         "expires_at": "2026-12-04T13:32:37.220Z",
         "mode": "exclusive",
         "work_branch": "work/issue-6/dot1-issue6-snowrim-20261204123237220"
+      }
+    },
+    "dot1-issue6-complete-20261204123458992": {
+      "digest": "48da5a909461feecee3a4c6febaae9dcc99d1b07569774d1d4e8cb20148e66e0",
+      "result": {
+        "task_id": "issue-6",
+        "claim_id": "dot1-issue6-snowrim-20261204123237220",
+        "artifact": {
+          "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md",
+          "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue6-snowrim-20261204123237220",
+          "at": "2026-12-04T12:34:58.992Z"
+        },
+        "delivery": {
+          "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md",
+          "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue6-snowrim-20261204123237220",
+          "at": "2026-12-04T12:34:58.992Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-6/v001__Dot-1__20261204T123458Z"
+        },
+        "status": "complete"
       }
     }
   },
