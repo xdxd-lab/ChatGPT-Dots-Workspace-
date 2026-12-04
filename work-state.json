@@ -281,7 +281,23 @@
       "created_by": "Dot#2",
       "created_at": "2026-12-03T13:48:35.896Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue23-lamp-20261204100410211",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T10:04:10.211Z",
+        "expires_at": "2026-12-04T11:04:10.211Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-23/dot1-issue23-lamp-20261204100410211"
+      },
+      "original_claim": {
+        "claim_id": "dot1-issue23-lamp-20261204100410211",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T10:04:10.211Z",
+        "expires_at": "2026-12-04T11:04:10.211Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-23/dot1-issue23-lamp-20261204100410211"
+      }
     },
     "issue-24": {
       "title": "[工作單][待製][P1][3D-A02] battle_craft｜孢子菌落 v001",
@@ -384,8 +400,8 @@
       "note": "工作板 14 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
     },
     "Dot#1": {
-      "at": "2026-12-04T09:30:06.864Z",
-      "note": "#28 認領登記；14 張其他待領。收件匣無新件；日常素材以工作板為準。"
+      "at": "2026-12-04T10:04:10.211Z",
+      "note": "#23 戰場路燈已登記認領，收件匣無新件。"
     },
     "Dot#2": {
       "at": "2026-12-03T13:48:35.896Z",
@@ -560,6 +576,18 @@
           "path": "完工物件/issue-28/v001__Dot-1__20261204T093850Z"
         },
         "status": "complete"
+      }
+    },
+    "dot1-issue23-lamp-20261204100410211": {
+      "digest": "f405ba6d3169d5071ebc8b3375984889c202432d7944f1a3c78bcb2b76633304",
+      "result": {
+        "task_id": "issue-23",
+        "claim_id": "dot1-issue23-lamp-20261204100410211",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T10:04:10.211Z",
+        "expires_at": "2026-12-04T11:04:10.211Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-23/dot1-issue23-lamp-20261204100410211"
       }
     }
   },
