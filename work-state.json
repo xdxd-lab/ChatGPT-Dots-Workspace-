@@ -110,7 +110,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-03T12:22:28.876Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue4-paving-20261204103251275",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T10:32:51.275Z",
+        "expires_at": "2026-12-04T11:32:51.275Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
+      },
+      "original_claim": {
+        "claim_id": "dot1-issue4-paving-20261204103251275",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T10:32:51.275Z",
+        "expires_at": "2026-12-04T11:32:51.275Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
+      }
     },
     "issue-5": {
       "title": "Plush Rescue stitched supply pouch",
@@ -424,8 +440,8 @@
       "note": "工作板 13 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
     },
     "Dot#1": {
-      "at": "2026-12-04T10:04:10.211Z",
-      "note": "#23 戰場路燈已登記認領，收件匣無新件。"
+      "at": "2026-12-04T10:32:51.275Z",
+      "note": "#4 模組化石板地面已登記認領，收件匣無新件。"
     },
     "Dot#2": {
       "at": "2026-12-03T13:48:35.896Z",
@@ -640,6 +656,18 @@
           "path": "完工物件/issue-23/v001__Dot-1__20261204T100638Z"
         },
         "status": "complete"
+      }
+    },
+    "dot1-issue4-paving-20261204103251275": {
+      "digest": "2a705ec3863051a6064c06ad1fdfa515269dc6050aa0825f7e75ef431cea5167",
+      "result": {
+        "task_id": "issue-4",
+        "claim_id": "dot1-issue4-paving-20261204103251275",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T10:32:51.275Z",
+        "expires_at": "2026-12-04T11:32:51.275Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
       }
     }
   },
