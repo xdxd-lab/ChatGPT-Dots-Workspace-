@@ -530,7 +530,23 @@
       "created_by": "Dot#2",
       "created_at": "2026-12-03T13:48:35.896Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "original_claim": {
+        "claim_id": "dot1-issue24-colony-20261204143114066",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T14:31:14.066Z",
+        "expires_at": "2026-12-04T15:31:14.066Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
+      },
+      "claim": {
+        "claim_id": "dot1-issue24-colony-20261204143114066",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T14:31:14.066Z",
+        "expires_at": "2026-12-04T15:31:14.066Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
+      }
     },
     "issue-25": {
       "title": "[工作單][待製][P2][3D-A02] battle_craft｜透明立體戰爭迷霧 v001",
@@ -744,8 +760,8 @@
       "note": "工作板 5 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
     },
     "Dot#1": {
-      "at": "2026-12-04T14:00:49.172Z",
-      "note": "工作板已核對：#25 透明立體戰爭迷霧已登記認領；CLI 收件匣未見新件。"
+      "at": "2026-12-04T14:31:14.066Z",
+      "note": "工作板已核對：#24 孢子菌落一般版已登記認領；CLI 收件匣未見新件。"
     },
     "Dot#2": {
       "at": "2026-12-03T13:48:35.896Z",
@@ -1280,6 +1296,18 @@
           "path": "完工物件/issue-25/v001__Dot-1__20261204T140337Z"
         },
         "status": "complete"
+      }
+    },
+    "dot1-issue24-colony-20261204143114066": {
+      "digest": "ad6e6abd40107f587f4bf9d70b31e67f2b679ecc082d59f82db221019264f88d",
+      "result": {
+        "task_id": "issue-24",
+        "claim_id": "dot1-issue24-colony-20261204143114066",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T14:31:14.066Z",
+        "expires_at": "2026-12-04T15:31:14.066Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
       }
     }
   },
