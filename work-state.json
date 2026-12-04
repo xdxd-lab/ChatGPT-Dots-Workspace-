@@ -185,16 +185,8 @@
       "resource_key": "3d_assets/unity_video_generation/sets/studio-cyclorama",
       "created_by": "Dot#3",
       "created_at": "2026-12-03T12:22:28.876Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T11:05:43.359Z",
-        "expires_at": "2026-12-04T12:05:43.359Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
-      },
       "original_claim": {
         "claim_id": "dot1-issue8-cyclorama-20261204110543359",
         "member": "Dot#1",
@@ -202,7 +194,39 @@
         "expires_at": "2026-12-04T12:05:43.359Z",
         "mode": "exclusive",
         "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
-      }
+      },
+      "claim_history": {
+        "dot1-issue8-cyclorama-20261204110543359": {
+          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+          "member": "Dot#1",
+          "claimed_at": "2026-12-04T11:05:43.359Z",
+          "expires_at": "2026-12-04T12:05:43.359Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
+        }
+      },
+      "completion": {
+        "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md",
+        "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
+        "member": "Dot#1",
+        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+        "at": "2026-12-04T11:07:35.400Z"
+      },
+      "deliveries": [
+        {
+          "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md",
+          "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+          "at": "2026-12-04T11:07:35.400Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-8/v001__Dot-1__20261204T110735Z"
+        }
+      ]
     },
     "issue-9": {
       "title": "[工作單][待領][P1][BC-B01] 十字對衝｜長幀漏算與給礦 CLI 對照 v001",
@@ -748,6 +772,34 @@
         "expires_at": "2026-12-04T12:05:43.359Z",
         "mode": "exclusive",
         "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
+      }
+    },
+    "dot1-issue8-complete-20261204T110735Z": {
+      "digest": "f9fa379456e54dc67433599008ce431d6aa3ae474b47f35f2018ca7d249444ff",
+      "result": {
+        "task_id": "issue-8",
+        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+        "artifact": {
+          "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md",
+          "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+          "at": "2026-12-04T11:07:35.400Z"
+        },
+        "delivery": {
+          "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md",
+          "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+          "at": "2026-12-04T11:07:35.400Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-8/v001__Dot-1__20261204T110735Z"
+        },
+        "status": "complete"
       }
     }
   },
