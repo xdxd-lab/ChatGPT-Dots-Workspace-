@@ -428,7 +428,23 @@
       "created_by": "Dot#2",
       "created_at": "2026-12-03T13:48:35.896Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "original_claim": {
+        "claim_id": "dot1-issue26-pot-20261204113004153",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T11:30:04.153Z",
+        "expires_at": "2026-12-04T12:30:04.153Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-26/dot1-issue26-pot-20261204113004153"
+      },
+      "claim": {
+        "claim_id": "dot1-issue26-pot-20261204113004153",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T11:30:04.153Z",
+        "expires_at": "2026-12-04T12:30:04.153Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-26/dot1-issue26-pot-20261204113004153"
+      }
     },
     "issue-27": {
       "title": "[工作單][待製][P2][3D-A02] battle_craft｜孢子菌落投射孢子 v001",
@@ -504,8 +520,8 @@
       "note": "工作板 11 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
     },
     "Dot#1": {
-      "at": "2026-12-04T11:05:43.359Z",
-      "note": "#8 無縫攝影棚弧形背景已登記認領，收件匣無新件。"
+      "at": "2026-12-04T11:30:04.153Z",
+      "note": "工作板已核對；#26 溫室工作臺小盆栽標準版已登記認領。CLI 收件匣沒有新件。"
     },
     "Dot#2": {
       "at": "2026-12-03T13:48:35.896Z",
@@ -800,6 +816,18 @@
           "path": "完工物件/issue-8/v001__Dot-1__20261204T110735Z"
         },
         "status": "complete"
+      }
+    },
+    "dot1-issue26-pot-20261204113004153": {
+      "digest": "68f0a07c63f2ec5b66b2bf059f0962755087c25b2d5d64e8b6857b19835daf1b",
+      "result": {
+        "task_id": "issue-26",
+        "claim_id": "dot1-issue26-pot-20261204113004153",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T11:30:04.153Z",
+        "expires_at": "2026-12-04T12:30:04.153Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-26/dot1-issue26-pot-20261204113004153"
       }
     }
   },
