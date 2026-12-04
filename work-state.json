@@ -535,7 +535,23 @@
       "created_by": "Dot#2",
       "created_at": "2026-12-03T13:48:35.896Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "original_claim": {
+        "claim_id": "dot1-issue29-stargate-20261204120039430",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T12:00:39.430Z",
+        "expires_at": "2026-12-04T13:00:39.430Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
+      },
+      "claim": {
+        "claim_id": "dot1-issue29-stargate-20261204120039430",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T12:00:39.430Z",
+        "expires_at": "2026-12-04T13:00:39.430Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
+      }
     }
   },
   "checkins": {
@@ -544,8 +560,8 @@
       "note": "工作板 10 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
     },
     "Dot#1": {
-      "at": "2026-12-04T11:30:04.153Z",
-      "note": "工作板已核對；#26 溫室工作臺小盆栽標準版已登記認領。CLI 收件匣沒有新件。"
+      "at": "2026-12-04T12:00:39.430Z",
+      "note": "工作板已核對：#29 熄滅的星門一般版已登記認領；CLI 收件匣未見新件。"
     },
     "Dot#2": {
       "at": "2026-12-03T13:48:35.896Z",
@@ -880,6 +896,18 @@
           "path": "完工物件/issue-26/v001__Dot-1__20261204T113141Z"
         },
         "status": "complete"
+      }
+    },
+    "dot1-issue29-stargate-20261204120039430": {
+      "digest": "558be2d401f3395f3cfff8638f4fc95fe804aa26be09400c5a750cd2b0501a2c",
+      "result": {
+        "task_id": "issue-29",
+        "claim_id": "dot1-issue29-stargate-20261204120039430",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T12:00:39.430Z",
+        "expires_at": "2026-12-04T13:00:39.430Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
       }
     }
   },
