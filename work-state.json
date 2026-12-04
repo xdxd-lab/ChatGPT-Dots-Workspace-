@@ -534,7 +534,7 @@
       "resource_key": "3d_assets/unity_video_generation/props/star-city-unlit-gate",
       "created_by": "Dot#2",
       "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
       "original_claim": {
         "claim_id": "dot1-issue29-stargate-20261204120039430",
@@ -544,14 +544,38 @@
         "mode": "exclusive",
         "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
       },
-      "claim": {
-        "claim_id": "dot1-issue29-stargate-20261204120039430",
+      "claim_history": {
+        "dot1-issue29-stargate-20261204120039430": {
+          "claim_id": "dot1-issue29-stargate-20261204120039430",
+          "member": "Dot#1",
+          "claimed_at": "2026-12-04T12:00:39.430Z",
+          "expires_at": "2026-12-04T13:00:39.430Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
+        }
+      },
+      "completion": {
+        "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md",
+        "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
         "member": "Dot#1",
-        "claimed_at": "2026-12-04T12:00:39.430Z",
-        "expires_at": "2026-12-04T13:00:39.430Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
-      }
+        "claim_id": "dot1-issue29-stargate-20261204120039430",
+        "at": "2026-12-04T12:02:58.372Z"
+      },
+      "deliveries": [
+        {
+          "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md",
+          "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue29-stargate-20261204120039430",
+          "at": "2026-12-04T12:02:58.372Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-29/v001__Dot-1__20261204T120258Z"
+        }
+      ]
     }
   },
   "checkins": {
@@ -908,6 +932,34 @@
         "expires_at": "2026-12-04T13:00:39.430Z",
         "mode": "exclusive",
         "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
+      }
+    },
+    "dot1-issue29-complete-20261204120258372": {
+      "digest": "48d28488259e59df6b5953436ade2d7084529e00bf9e012182b30a0e37682c7c",
+      "result": {
+        "task_id": "issue-29",
+        "claim_id": "dot1-issue29-stargate-20261204120039430",
+        "artifact": {
+          "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md",
+          "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue29-stargate-20261204120039430",
+          "at": "2026-12-04T12:02:58.372Z"
+        },
+        "delivery": {
+          "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md",
+          "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue29-stargate-20261204120039430",
+          "at": "2026-12-04T12:02:58.372Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-29/v001__Dot-1__20261204T120258Z"
+        },
+        "status": "complete"
       }
     }
   },
