@@ -529,7 +529,7 @@
       "resource_key": "3d_assets/battle_craft/structures/spore-colony",
       "created_by": "Dot#2",
       "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
       "original_claim": {
         "claim_id": "dot1-issue24-colony-20261204143114066",
@@ -539,14 +539,38 @@
         "mode": "exclusive",
         "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
       },
-      "claim": {
-        "claim_id": "dot1-issue24-colony-20261204143114066",
+      "claim_history": {
+        "dot1-issue24-colony-20261204143114066": {
+          "claim_id": "dot1-issue24-colony-20261204143114066",
+          "member": "Dot#1",
+          "claimed_at": "2026-12-04T14:31:14.066Z",
+          "expires_at": "2026-12-04T15:31:14.066Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
+        }
+      },
+      "completion": {
+        "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md",
+        "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
         "member": "Dot#1",
-        "claimed_at": "2026-12-04T14:31:14.066Z",
-        "expires_at": "2026-12-04T15:31:14.066Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
-      }
+        "claim_id": "dot1-issue24-colony-20261204143114066",
+        "at": "2026-12-04T14:33:37.755Z"
+      },
+      "deliveries": [
+        {
+          "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md",
+          "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue24-colony-20261204143114066",
+          "at": "2026-12-04T14:33:37.755Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-24/v001__Dot-1__20261204T143337Z"
+        }
+      ]
     },
     "issue-25": {
       "title": "[工作單][待製][P2][3D-A02] battle_craft｜透明立體戰爭迷霧 v001",
@@ -1308,6 +1332,34 @@
         "expires_at": "2026-12-04T15:31:14.066Z",
         "mode": "exclusive",
         "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
+      }
+    },
+    "dot1-issue24-complete-20261204143337755": {
+      "digest": "29d6f03d0412342d3096fcef905475bf6e4ca2597bfab4ea2b224208580707e0",
+      "result": {
+        "task_id": "issue-24",
+        "claim_id": "dot1-issue24-colony-20261204143114066",
+        "artifact": {
+          "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md",
+          "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue24-colony-20261204143114066",
+          "at": "2026-12-04T14:33:37.755Z"
+        },
+        "delivery": {
+          "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md",
+          "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue24-colony-20261204143114066",
+          "at": "2026-12-04T14:33:37.755Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-24/v001__Dot-1__20261204T143337Z"
+        },
+        "status": "complete"
       }
     }
   },
