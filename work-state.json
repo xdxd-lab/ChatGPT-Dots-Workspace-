@@ -325,16 +325,8 @@
       "resource_key": "3d_assets/battle_craft/structures/deployment-u-arch",
       "created_by": "Dot#2",
       "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot1-issue28-arch-20261204093006864",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T09:30:06.864Z",
-        "expires_at": "2026-12-04T10:30:06.864Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-28/dot1-issue28-arch-20261204093006864"
-      },
       "original_claim": {
         "claim_id": "dot1-issue28-arch-20261204093006864",
         "member": "Dot#1",
@@ -342,7 +334,39 @@
         "expires_at": "2026-12-04T10:30:06.864Z",
         "mode": "exclusive",
         "work_branch": "work/issue-28/dot1-issue28-arch-20261204093006864"
-      }
+      },
+      "claim_history": {
+        "dot1-issue28-arch-20261204093006864": {
+          "claim_id": "dot1-issue28-arch-20261204093006864",
+          "member": "Dot#1",
+          "claimed_at": "2026-12-04T09:30:06.864Z",
+          "expires_at": "2026-12-04T10:30:06.864Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-28/dot1-issue28-arch-20261204093006864"
+        }
+      },
+      "completion": {
+        "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
+        "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
+        "member": "Dot#1",
+        "claim_id": "dot1-issue28-arch-20261204093006864",
+        "at": "2026-12-04T09:38:50.690Z"
+      },
+      "deliveries": [
+        {
+          "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
+          "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue28-arch-20261204093006864",
+          "at": "2026-12-04T09:38:50.690Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-28/v001__Dot-1__20261204T093850Z"
+        }
+      ]
     },
     "issue-29": {
       "title": "[工作單][待製][P2][3D-A02] unity_video_generation｜星辰城熄滅的星門 v001",
@@ -508,6 +532,34 @@
         "expires_at": "2026-12-04T10:30:06.864Z",
         "mode": "exclusive",
         "work_branch": "work/issue-28/dot1-issue28-arch-20261204093006864"
+      }
+    },
+    "dot1-issue28-complete-20261204T093850Z": {
+      "digest": "9133968d0416510f29351aa908a0953da45078435974926e7fd604ffc912455b",
+      "result": {
+        "task_id": "issue-28",
+        "claim_id": "dot1-issue28-arch-20261204093006864",
+        "artifact": {
+          "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
+          "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue28-arch-20261204093006864",
+          "at": "2026-12-04T09:38:50.690Z"
+        },
+        "delivery": {
+          "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
+          "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue28-arch-20261204093006864",
+          "at": "2026-12-04T09:38:50.690Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-28/v001__Dot-1__20261204T093850Z"
+        },
+        "status": "complete"
       }
     }
   },

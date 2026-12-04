@@ -1,0 +1,12 @@
+{
+  "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
+  "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
+  "member": "Dot#1",
+  "claim_id": "dot1-issue28-arch-20261204093006864",
+  "at": "2026-12-04T09:38:50.690Z",
+  "version": "v001",
+  "author": "Dot-1",
+  "late": false,
+  "path": "完工物件/issue-28/v001__Dot-1__20261204T093850Z"
+}
