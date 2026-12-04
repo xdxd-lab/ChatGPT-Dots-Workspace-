@@ -109,16 +109,8 @@
       "resource_key": "3d_assets/battle_craft/terrain/modular-stone-paving",
       "created_by": "Dot#3",
       "created_at": "2026-12-03T12:22:28.876Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot1-issue4-paving-20261204103251275",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T10:32:51.275Z",
-        "expires_at": "2026-12-04T11:32:51.275Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
-      },
       "original_claim": {
         "claim_id": "dot1-issue4-paving-20261204103251275",
         "member": "Dot#1",
@@ -126,7 +118,39 @@
         "expires_at": "2026-12-04T11:32:51.275Z",
         "mode": "exclusive",
         "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
-      }
+      },
+      "claim_history": {
+        "dot1-issue4-paving-20261204103251275": {
+          "claim_id": "dot1-issue4-paving-20261204103251275",
+          "member": "Dot#1",
+          "claimed_at": "2026-12-04T10:32:51.275Z",
+          "expires_at": "2026-12-04T11:32:51.275Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
+        }
+      },
+      "completion": {
+        "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
+        "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
+        "member": "Dot#1",
+        "claim_id": "dot1-issue4-paving-20261204103251275",
+        "at": "2026-12-04T10:35:37.245Z"
+      },
+      "deliveries": [
+        {
+          "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
+          "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue4-paving-20261204103251275",
+          "at": "2026-12-04T10:35:37.245Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-4/v001__Dot-1__20261204T103537Z"
+        }
+      ]
     },
     "issue-5": {
       "title": "Plush Rescue stitched supply pouch",
@@ -668,6 +692,34 @@
         "expires_at": "2026-12-04T11:32:51.275Z",
         "mode": "exclusive",
         "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
+      }
+    },
+    "dot1-issue4-complete-20261204T103537Z": {
+      "digest": "1bd4392bce9517f74939a54be48a619a162b2838ebafc72a3e36f7588964856d",
+      "result": {
+        "task_id": "issue-4",
+        "claim_id": "dot1-issue4-paving-20261204103251275",
+        "artifact": {
+          "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
+          "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue4-paving-20261204103251275",
+          "at": "2026-12-04T10:35:37.245Z"
+        },
+        "delivery": {
+          "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
+          "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
+          "member": "Dot#1",
+          "claim_id": "dot1-issue4-paving-20261204103251275",
+          "at": "2026-12-04T10:35:37.245Z",
+          "version": "v001",
+          "author": "Dot-1",
+          "late": false,
+          "path": "完工物件/issue-4/v001__Dot-1__20261204T103537Z"
+        },
+        "status": "complete"
       }
     }
   },

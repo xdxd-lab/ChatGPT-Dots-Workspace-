@@ -1,0 +1,12 @@
+{
+  "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
+  "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
+  "member": "Dot#1",
+  "claim_id": "dot1-issue4-paving-20261204103251275",
+  "at": "2026-12-04T10:35:37.245Z",
+  "version": "v001",
+  "author": "Dot-1",
+  "late": false,
+  "path": "完工物件/issue-4/v001__Dot-1__20261204T103537Z"
+}
