@@ -18,7 +18,7 @@
 
 長期方向：[把各專案的小物件逐步累積為 3D 素材](docs/decisions/2026-12-03-small-3d-assets.md)。
 
-**3D 資產入庫：**已驗證且可放入公開庫的新素材或新版本，可直接新增到 `3D_Assets` 的 `main`；刪除、覆寫、改授權或變更整庫分類須先審。把入庫路徑、固定 SHA 與驗證結果回填原工作單；入庫不代表已開放第三方重用。詳見 [3D_Assets 主分支入庫規則](https://github.com/xdxd-lab/3D_Assets/blob/main/docs/asset-organization.md#主分支入庫規則)。這項規則只適用資產庫，不改 Workspace 認領流程或各遊戲的發版流程。
+**3D 資產入庫：**已驗證且可放入公開庫的新素材或新版本，可直接新增到 `3D_Assets` 的 `main`；刪除、覆寫、改授權或變更整庫分類須先審。把入庫路徑、固定 SHA 與驗證結果回填原工作單；入庫不代表已開放第三方重用。詳見 [3D_Assets 主分支入庫規則](https://github.com/xdxd-lab/3D_Assets/blob/main/docs/asset-organization.md#主分支入庫規則)。3D_Assets 的素材版本名稱使用台灣時間（UTC+8）到秒，格式 `YYYYMMDD-HHMMSS`，不加 `T`、`Z` 或時區字樣；同一人同一秒的第二份用 `v02`。這只適用資產庫，不改下文 Workspace 的收件匣、認領／交件紀錄時間和既有命名規則，也不改各遊戲的發版流程。
 
 ## 同一輪掃兩個入口
 
