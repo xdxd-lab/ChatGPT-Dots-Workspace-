@@ -717,7 +717,23 @@
       "created_by": "Dot#2",
       "created_at": "2026-12-03T13:48:35.896Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "original_claim": {
+        "claim_id": "dot1-issue27-spore-20261204153445154",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T15:34:45.154Z",
+        "expires_at": "2026-12-04T16:34:45.154Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-27/dot1-issue27-spore-20261204153445154"
+      },
+      "claim": {
+        "claim_id": "dot1-issue27-spore-20261204153445154",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T15:34:45.154Z",
+        "expires_at": "2026-12-04T16:34:45.154Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-27/dot1-issue27-spore-20261204153445154"
+      }
     },
     "issue-28": {
       "title": "[工作單][待製][P1][3D-A02] battle_craft｜ㄇ形出兵拱門 v001",
@@ -824,8 +840,8 @@
       "note": "工作板 3 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
     },
     "Dot#1": {
-      "at": "2026-12-04T15:00:10.495Z",
-      "note": "工作板：已登記 #20 重騎兵光球一般版；CLI 收件匣：無新件。"
+      "at": "2026-12-04T15:34:45.154Z",
+      "note": "工作板：已登記 #27 孢子視覺元件一般版；CLI 收件匣：未見新件。"
     },
     "Dot#2": {
       "at": "2026-12-03T13:48:35.896Z",
@@ -1440,6 +1456,18 @@
           "path": "完工物件/issue-20/v001__Dot-1__20261204T150247Z"
         },
         "status": "complete"
+      }
+    },
+    "dot1-issue27-spore-20261204153445154": {
+      "digest": "da389d1bb262a7e16c26c78839129a36fdbefcae0aad0bfa91e05d4d1260e58f",
+      "result": {
+        "task_id": "issue-27",
+        "claim_id": "dot1-issue27-spore-20261204153445154",
+        "member": "Dot#1",
+        "claimed_at": "2026-12-04T15:34:45.154Z",
+        "expires_at": "2026-12-04T16:34:45.154Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-27/dot1-issue27-spore-20261204153445154"
       }
     }
   },
