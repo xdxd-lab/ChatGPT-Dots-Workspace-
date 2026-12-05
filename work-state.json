@@ -832,6 +832,276 @@
           "path": "完工物件/issue-29/v001__Dot-1__20261204T120258Z"
         }
       ]
+    },
+    "issue-30": {
+      "title": "[工作單][待製][P2][3D-A03-01] 布偶救援隊｜院落疊放貨箱 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/30",
+      "resource_key": "3d_assets/plush_rescue/props/courtyard-shipping-crate",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:35.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-31": {
+      "title": "[工作單][待製][P2][3D-A03-02] 布偶救援隊｜攤架上的繞線毛線球 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/31",
+      "resource_key": "3d_assets/plush_rescue/props/market-yarn-ball",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:39.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-32": {
+      "title": "[工作單][待製][P2][3D-A03-03] 布偶救援隊｜市集邊界木柵欄 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/32",
+      "resource_key": "3d_assets/plush_rescue/environments/market-picket-fence",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:39.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-33": {
+      "title": "[工作單][待製][P2][3D-A03-04] 布偶救援隊｜街尾雙層商店立面 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/33",
+      "resource_key": "3d_assets/plush_rescue/environments/courtyard-shopfront",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:40.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-34": {
+      "title": "[工作單][待製][P2][3D-A03-05] 布偶救援隊｜院落三層木貨架 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/34",
+      "resource_key": "3d_assets/plush_rescue/environments/courtyard-market-rack",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:41.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-35": {
+      "title": "[工作單][待製][P2][3D-A03-06] 布偶救援隊｜小鎮入口三角旗串 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/35",
+      "resource_key": "3d_assets/plush_rescue/environments/courtyard-pennant-line",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:42.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-36": {
+      "title": "[工作單][待製][P2][3D-A03-07] 布偶救援隊｜溫室空工作桌 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/36",
+      "resource_key": "3d_assets/plush_rescue/environments/greenhouse-worktable",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:43.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-37": {
+      "title": "[工作單][待製][P2][3D-A03-08] 布偶救援隊｜溫室拱肋玻璃跨間 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/37",
+      "resource_key": "3d_assets/plush_rescue/environments/greenhouse-glazed-bay",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:44.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-38": {
+      "title": "[工作單][待製][P2][3D-A03-09] 布偶救援隊｜溫室長嘴澆水壺 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/38",
+      "resource_key": "3d_assets/plush_rescue/props/greenhouse-watering-can",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:45.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-39": {
+      "title": "[工作單][待製][P2][3D-A03-10] 布偶救援隊｜遊樂場旋轉臺燈篷 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/39",
+      "resource_key": "3d_assets/plush_rescue/environments/midway-carousel-canopy",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:46.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-40": {
+      "title": "[工作單][待製][P2][3D-A03-11] 布偶救援隊｜月光售票亭 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/40",
+      "resource_key": "3d_assets/plush_rescue/environments/midway-ticket-kiosk",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:47.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-41": {
+      "title": "[工作單][待製][P2][3D-A03-12] 布偶救援隊｜遊樂場糖果攤推車 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/41",
+      "resource_key": "3d_assets/plush_rescue/props/midway-confection-cart",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:48.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-42": {
+      "title": "[工作單][待製][P2][3D-A03-13] 布偶救援隊｜遊樂場跨街垂弧燈串 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/42",
+      "resource_key": "3d_assets/plush_rescue/environments/midway-festoon-lights",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:49.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-43": {
+      "title": "[工作單][待製][P2][3D-A03-14] 布偶救援隊｜天際線摩天輪 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/43",
+      "resource_key": "3d_assets/plush_rescue/environments/midway-ferris-wheel",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:50.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-44": {
+      "title": "[工作單][待製][P2][3D-A03-15] 布偶救援隊｜遠景熱氣球 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/44",
+      "resource_key": "3d_assets/plush_rescue/props/midway-sky-balloon",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:51.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-45": {
+      "title": "[工作單][待製][P2][3D-A03-16] 布偶救援隊｜糖果攤螺旋棒棒糖 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/45",
+      "resource_key": "3d_assets/plush_rescue/props/midway-spiral-lollipop",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:52.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-46": {
+      "title": "[工作單][待製][P2][3D-A03-17] 布偶救援隊｜工坊發條齒盤徽記 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/46",
+      "resource_key": "3d_assets/plush_rescue/props/workshop-winding-dial",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:52.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-47": {
+      "title": "[工作單][待製][P2][3D-A03-18] 布偶救援隊｜工坊布套馬蹄磁鐵 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/47",
+      "resource_key": "3d_assets/plush_rescue/props/workshop-padded-magnet",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:53.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-48": {
+      "title": "[工作單][待製][P2][3D-A03-19] 布偶救援隊｜流星雙尾獎章 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/48",
+      "resource_key": "3d_assets/plush_rescue/props/workshop-star-rosette",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:54.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-49": {
+      "title": "[工作單][待製][P2][3D-A03-20] 布偶救援隊｜工坊摺疊拼布毯 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/49",
+      "resource_key": "3d_assets/plush_rescue/props/workshop-folded-quilt",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:56.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-50": {
+      "title": "[工作單][待製][P2][3D-A03-21] 布偶救援隊｜快遞員繫帶短靴 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/50",
+      "resource_key": "3d_assets/plush_rescue/props/workshop-courier-boot",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:56.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-51": {
+      "title": "[工作單][待製][P2][3D-A03-22] 雪地敲敲樂｜西岸測量小屋 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/51",
+      "resource_key": "3d_assets/whackamole_polarbear/props/west-bank-survey-hut",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:58.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-52": {
+      "title": "[工作單][待製][P2][3D-A03-23] 雪地敲敲樂｜東岸剖面藍冰洞 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/52",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/east-bank-ice-cave",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:06:59.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-53": {
+      "title": "[工作單][待製][P2][3D-A03-24] 雪地敲敲樂｜湖面漂浮冰板 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/53",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/lake-drift-floe",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:07:00.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-54": {
+      "title": "[工作單][待製][P2][3D-A03-25] 雪地敲敲樂｜遠岸階狀方山 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/54",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/lakeshore-terraced-mesa",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:07:01.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-55": {
+      "title": "[工作單][待製][P2][3D-A03-26] 雪地敲敲樂｜冰湖夜空極光幕 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/55",
+      "resource_key": "3d_assets/whackamole_polarbear/effects/lake-aurora-curtain",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:07:02.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-56": {
+      "title": "[工作單][待製][P2][3D-A03-27] 萌獸鬥技場｜玻璃港潮鐘刻度盤 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/56",
+      "resource_key": "3d_assets/beast_fighter/arenas/glass-harbor-tide-clock",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:07:03.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-57": {
+      "title": "[工作單][待製][P2][3D-A03-28] 萌獸鬥技場｜戲臺吊掛宮燈 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/57",
+      "resource_key": "3d_assets/beast_fighter/arenas/theatre-palace-lantern",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:07:04.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-58": {
+      "title": "[工作單][待製][P2][3D-A03-29] 萌獸鬥技場｜雲階舞臺立鼓 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/58",
+      "resource_key": "3d_assets/beast_fighter/arenas/cloud-stage-drum",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:07:05.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-59": {
+      "title": "[工作單][待製][P2][3D-A03-30] 萌獸鬥技場｜雪山北辰觀測器 v001",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/59",
+      "resource_key": "3d_assets/beast_fighter/arenas/snowfield-polaris-instrument",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-05T05:07:06.000Z",
+      "status": "open",
+      "checkpoints": []
     }
   },
   "checkins": {
